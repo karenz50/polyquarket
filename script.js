@@ -1346,6 +1346,10 @@ function adjPanelHTML() {
       <span class="adj-user-name">${esc(selectedAdjUser)}</span>
       <span class="adj-user-bal" id="adj-cur-bal">${fmt$(u.balance)}</span>
     </div>
+    <div class="adj-user-pass">
+      <span class="adj-pass-label">Password:</span>
+      <code class="adj-pass-value">${esc(u.password ?? '')}</code>
+    </div>
     <div class="adj-controls">
       <div class="amount-row">
         <span class="amount-prefix">$</span>
